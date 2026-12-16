@@ -1,0 +1,28 @@
+/* 1 function from 0x0216A850 to 0x0216A870 (ov057 .init), found by ds-decomp. */
+/* Overlay 057 static initializer: initializes the overlay's static buffer and registers its destructor with the C++ runtime. */
+#include "common.h"
+
+#pragma define_section init ".init" abs32 RX
+
+void vector2u8_init(void *);
+void register_cleanup(void *, void *, void *);
+void vector2u8_slot_00(void);
+
+extern u8 data_ov057_0216a880[];
+extern u8 data_ov057_0216a888[];
+
+#pragma section init begin
+
+#pragma thumb on
+/* Likely name: Overlay_StaticInit
+ * Registers the overlay-local static object in data_ov057_*.  vector2u8_init
+ * clears the embedded buffer and register_cleanup installs vector2u8_slot_00 as its
+ * destructor (__cxa_atexit-style registration).
+ */
+void __sinit_ov057_0216a850(void) {
+    vector2u8_init(data_ov057_0216a880);
+    register_cleanup(data_ov057_0216a880, (void *)vector2u8_slot_00, data_ov057_0216a888);
+}
+#pragma thumb off
+
+#pragma section init end
