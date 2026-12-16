@@ -1,0 +1,7 @@
+    .text       start:0x0216a2e0 end:0x0216b180 kind:code align:32
+    .init       start:0x0216b180 end:0x0216b1a0 kind:code align:4
+    .ctor       start:0x0216b1a0 end:0x0216b1a8 kind:rodata align:4
+    .bss        start:0x0216b1c0 end:0x0216b1e0 kind:bss align:32
+
+src/auto/ov080_0216A2E0.c:
+    .text start:0x0216a2e0 end:0x0216b180

@@ -1,0 +1,13 @@
+    .text       start:0x0216a2e0 end:0x0216a830 kind:code align:32
+    .init       start:0x0216a830 end:0x0216a850 kind:code align:4
+    .ctor       start:0x0216a850 end:0x0216a858 kind:rodata align:4
+    .bss        start:0x0216a860 end:0x0216a880 kind:bss align:32
+
+src/auto/ov074_0216A2E0.c:
+    .text start:0x0216a2e0 end:0x0216a2e8
+
+src/auto/ov074_0216A2E8.c:
+    .text start:0x0216a2e8 end:0x0216a830
+
+src/auto/ov074_0216A830.c:
+    .init start:0x0216a830 end:0x0216a850
