@@ -1,0 +1,8 @@
+ov000_overlay_entry kind:function(thumb,size=0x8) addr:0x0216a2e0
+ov000_event_dispatch kind:function(thumb,size=0x338) addr:0x0216a2e8
+ov000_overlay_register kind:function(thumb,size=0x10) addr:0x0216a620
+__sinit_ov000_0216a630 kind:function(thumb,size=0x20) addr:0x0216a630
+.p__sinit_ov000_0216a630 kind:data(word) addr:0x0216a650
+.p__sinit_ov000_0216a620 kind:data(word) addr:0x0216a654
+data_ov000_0216a660 kind:bss addr:0x0216a660
+data_ov000_0216a668 kind:bss addr:0x0216a668

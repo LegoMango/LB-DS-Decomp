@@ -1,0 +1,8 @@
+ov003_overlay_entry kind:function(thumb,size=0x8) addr:0x0216a2e0
+ov003_event_dispatch kind:function(thumb,size=0x15c) addr:0x0216a2e8
+ov003_register_entry_point kind:function(thumb,size=0x10) addr:0x0216a444
+__sinit_ov003_0216a454 kind:function(thumb,size=0x20) addr:0x0216a454
+.p__sinit_ov003_0216a454 kind:data(word) addr:0x0216a474
+.p__sinit_ov003_0216a444 kind:data(word) addr:0x0216a478
+data_ov003_0216a480 kind:bss addr:0x0216a480
+data_ov003_0216a488 kind:bss addr:0x0216a488

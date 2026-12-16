@@ -1,0 +1,8 @@
+ov002_entry_point kind:function(thumb,size=0x8) addr:0x0216a2e0
+Ov002_DispatchEvent kind:function(thumb,size=0x220) addr:0x0216a2e8
+ov002_register_entry_point kind:function(thumb,size=0x10) addr:0x0216a508
+__sinit_ov002_0216a518 kind:function(thumb,size=0x20) addr:0x0216a518
+.p__sinit_ov002_0216a518 kind:data(word) addr:0x0216a538
+.p__sinit_ov002_0216a508 kind:data(word) addr:0x0216a53c
+data_ov002_0216a560 kind:bss addr:0x0216a560
+data_ov002_0216a568 kind:bss addr:0x0216a568

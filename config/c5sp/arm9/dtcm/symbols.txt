@@ -1,0 +1,3 @@
+g_irq_vectors kind:data(any) addr:0x027e0000
+data_027e0021 kind:data(any) addr:0x027e0021
+g_irq_wait_queue kind:bss addr:0x027e0060
