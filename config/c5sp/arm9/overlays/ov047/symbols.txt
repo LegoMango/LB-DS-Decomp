@@ -1,0 +1,9 @@
+func_ov047_0216a2e0 kind:function(thumb,size=0x8) addr:0x0216a2e0
+func_ov047_0216a2e8 kind:function(thumb,size=0x18cc) addr:0x0216a2e8
+.L_0216bb74 kind:label(thumb) addr:0x0216bb74 local
+func_ov047_0216bbb4 kind:function(thumb,size=0x10) addr:0x0216bbb4
+__sinit_ov047_0216bbc4 kind:function(thumb,size=0x20) addr:0x0216bbc4
+.p__sinit_ov047_0216bbc4 kind:data(word) addr:0x0216bbe4
+.p__sinit_ov047_0216bbb4 kind:data(word) addr:0x0216bbe8
+data_ov047_0216bc00 kind:bss addr:0x0216bc00
+data_ov047_0216bc08 kind:bss addr:0x0216bc08

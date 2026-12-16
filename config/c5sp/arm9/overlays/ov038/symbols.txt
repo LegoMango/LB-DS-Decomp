@@ -1,0 +1,8 @@
+func_ov038_0216a2e0 kind:function(thumb,size=0x8) addr:0x0216a2e0
+ov038_event_dispatch kind:function(thumb,size=0x3a8) addr:0x0216a2e8
+func_ov038_0216a690 kind:function(thumb,size=0x10) addr:0x0216a690
+__sinit_ov038_0216a6a0 kind:function(thumb,size=0x20) addr:0x0216a6a0
+.p__sinit_ov038_0216a6a0 kind:data(word) addr:0x0216a6c0
+.p__sinit_ov038_0216a690 kind:data(word) addr:0x0216a6c4
+data_ov038_0216a6e0 kind:bss addr:0x0216a6e0
+data_ov038_0216a6e8 kind:bss addr:0x0216a6e8
